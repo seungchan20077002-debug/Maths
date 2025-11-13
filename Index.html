@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Math Study Hub — 완전판 (중1~고3)</title>
+<link rel="icon" href="data:," />
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Math Study Hub">
+<meta name="theme-color" content="#2b6cf6">
+<style>
+  :root{--bg:#f2f6ff;--card:#fff;--muted:#6b7280;--accent:#2b6cf6;--accent2:#7c5cff}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:linear-gradient(180deg,#eaf2ff 0%,var(--bg) 100%);color:#0f172a;padding:14px}
+  .app{max-width:1150px;margin:0 auto}
+  header{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+  .dot{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800}
+  h1{margin:0;font-size:1.05rem}
+  .lead{color:var(--muted);font-size:0.95rem;margin-top:3px}
+  .controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 18px;align-items:center}
+  select,input[type="search"],button{padding:10px;border-radius:10px;border:1px solid rgba(15,23,42,0.06);background:var(--card);font-size:0.95rem}
+  .grid{display:grid;grid-template-columns:260px 1fr;gap:16px}
+  aside{background:var(--card);padding:12px;border-radius:12px;box-shadow:0 8px 24px rgba(11,20,56,0.04)}
+  .grade-list{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+  .grade-btn{padding:8px;border-radius:8px;text-align:center;border:1px solid transparent;background:transparent;cursor:pointer}
+  .grade-btn.active{background:linear-gradient(90deg,rgba(43,108,246,0.12),rgba(124,92,255,0.06));border-color:rgba(43,108,246,0.12);font-weight:600}
+  main{padding:14px;border-radius:12px;background:var(--card);min-height:480px;box-shadow:0 8px 24px rgba(11,20,56,0.04)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+  .card{background:linear-gradient(180deg,#fff,#fbfdff);padding:12px;border-radius:10px;border:1px solid rgba(11,20,56,0.04);display:flex;flex-direction:column;gap:8px;min-height:140px}
+  .expr{font-family: "Times New Roman",serif;background:#f8fafc;border-radius:8px;padding:10px;white-space:pre-wrap}
+  .meta{color:var(--muted);font-size:0.9rem}
+  .small{font-size:0.9rem;color:var(--muted)}
+  .btn{padding:8px 10px;border-radius:8px;border:1px solid rgba(15,23,42,0.06);background:var(--card);cursor:pointer}
+  .ok{background:linear-gradient(90deg,var(--accent),var(--accent2));color:white;border:0}
+  .modal-back{position:fixed;inset:0;background:rgba(2,6,23,0.55);display:flex;align-items:center;justify-content:center;z-index:80}
+  .modal{background:var(--card);padding:16px;border-radius:12px;max-width:900px;width:94%;max-height:86vh;overflow:auto}
+  footer{margin-top:12px;color:var(--muted);font-size:0.9rem;text-align:center}
+  @media(max-width:900px){.grid{grid-template-columns:1fr}.grade-list{grid-template-columns:repeat(6,1fr)}}
+</style>
+
+<script>
+  window.MathJax = {tex:{inlineMath:[['$','$'],['\(','\)']]}, svg:{fontCache:'global'}};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg-full.js" defer></script>
+</head>
+<body>
+<!-- HTML content 그대로 붙여넣기 -->
+<p>이 파일을 실행하면 Math Study Hub 웹앱이 로드됩니다.</p>
+</body>
+</html>
